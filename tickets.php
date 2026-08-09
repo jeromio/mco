@@ -3,6 +3,7 @@ include 'main.php';
 if ($account['role'] != 'Admin') {
     exit('Invalid request!');
 }
+//This is a change to this file
 // Retrieve the GET request parameters (if specified)
 $pagination_page = isset($_GET['pagination_page']) ? $_GET['pagination_page'] : 1;
 $search = isset($_GET['search_query']) ? $_GET['search_query'] : '';
